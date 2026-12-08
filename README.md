@@ -58,8 +58,11 @@ npm run build
 
 ## 배포
 
-- Vercel 프로젝트 `filter-market` (Hobby) 이 GitHub `namchul/filter-market` main 브랜치와 연결되어 있어,
-  main 에 푸시하면 자동 재배포됩니다.
+- **https://filter-market.vercel.app** — Vercel Hobby 프로젝트 `filter-market`(팀 namchul).
+  GitHub `namchul/filter-market` main 브랜치와 연결되어 있어 main 에 푸시하면 자동 재배포됩니다.
+- 첫 배포: 커밋 `c35f087` (49초, Ready, Production) → 최신: 커밋 `9328a02` (29초, Ready)
+- Vercel 대시보드 UI가 원격 브라우저에서 데이터를 못 불러와, 프로젝트 생성 후에는 **커밋 푸시로 배포를 트리거**했습니다.
+  (Vercel GitHub App 접근 범위에 이 저장소를 추가해야 Import 목록에 나타납니다.)
 - 이 작업 환경은 Pickle 의 GitHub 연결이 끊겨 있어 `git push` 대신 REST API 로 올립니다:
 
 ```bash
