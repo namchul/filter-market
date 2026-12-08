@@ -1,5 +1,7 @@
 # 필터마켓 (filter-market)
 
+> 가정용 교체 필터·생필품 쇼핑 PWA — Next.js 15 App Router, Vercel Hobby 배포.
+
 가정용 **교체 필터·생필품** 전문 모바일 쇼핑 웹앱(PWA). 에이블리 스타일의 모바일 셸 + 교체주기 D-day 트래커.
 
 - 공개 주소: **https://filter-market.vercel.app** (Vercel Hobby, 무료)
